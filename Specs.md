@@ -1,10 +1,11 @@
 ## Kernel
 - Bootloader: multiboot2
 
-### Features:
+### Features
 - GDT
 - IDT
 - PIT
+- IRQ handler
 - Heap allocator
 - Dynamic list
 - Serial IO
