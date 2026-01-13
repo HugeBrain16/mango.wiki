@@ -1,6 +1,7 @@
 ## Kernel
 - Bootloader: multiboot2
-- Features:
+
+### Features:
 - GDT
 - IDT
 - PIT
