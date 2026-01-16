@@ -18,5 +18,4 @@
 
 ## File System
 - Case sensitive
-- Max file name length: 512
-- Max size: 16384 (16Kb)
+- Max file name length: 32
