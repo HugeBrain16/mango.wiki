@@ -19,3 +19,4 @@
 ## File System
 - Case sensitive
 - Max file name length: 32
+- Min disk size: 1.1M
