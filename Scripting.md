@@ -1,31 +1,42 @@
 # Keywords
 ## let
-Used to define a variable
+Used to define/define a variable
 
 ```
-let x = 10;
+let n = 10;
+
+let x;
+let y;
+
+x = 10;
+y = 20;
 ```
 
-## print
-Print a literal value or from a variable
+# Built-in calls
+## `print(...)`
+Print values to terminal  
+can take unlimited arguments
 
 ```
-let msg = "Hello world!";
-print name;
+let msg = "Important message";
+print(msg);
 ```
 
-## println
-Print a literal value or from a variable, ends with a newline char
+## `println(...)`
+Print values to terminal with newline  
+can take unlimited arguments
 
 ```
-let msg = "Hello world!";
-println msg;
+let msg = "Critical message";
+println(msg);
 ```
 
-## exec
-Execute a command string
+## `exec(command)`
+Execute commands  
+takes 1 argument
 
 ```
-exec "newfile impossiblefile.txt";
-println "File created";
+println("Right now is...");
+exec("time");
+exec("date");
 ```
