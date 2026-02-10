@@ -1,6 +1,6 @@
 # Keywords
 ## `let`
-Used to define/define a variable
+Used to declare/define a variable
 
 ```
 let n = 10;
@@ -10,6 +10,41 @@ let y;
 
 x = 10;
 y = 20;
+```
+
+## `func`
+Used to define a function
+
+```
+func say(msg) {
+  println(msg);
+}
+
+say("Great things are happening...");
+```
+
+## `return`
+
+Used in a function to return a value
+
+```
+func format(user, msg) {
+  return user + ": " + msg;
+}
+
+let str = format("mango", "says this");
+println(str);
+```
+
+## `null`
+
+null
+
+```
+let x = 10;
+println(x);
+x = null;
+println(x);
 ```
 
 # Built-in calls
