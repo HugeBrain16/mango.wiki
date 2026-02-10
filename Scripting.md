@@ -75,3 +75,32 @@ println("Right now is...");
 exec("time");
 exec("date");
 ```
+
+## `as_str()`
+takes 1 argument
+
+```
+let score = 1337;
+
+println("My score: " + as_str(score));
+```
+
+## `as_int()`
+takes 1 argument
+
+```
+let score = 1337;
+let input_score = "-1000";
+
+score = score + as_int(input_score);
+println(score);
+```
+
+## `as_float()`
+takes 1 argument
+
+```
+let asdf = "1.25";
+
+println(as_float(asdf));
+```
