@@ -47,6 +47,24 @@ x = null;
 println(x);
 ```
 
+## `true` & `false`
+
+boolean types
+
+## `if` & `else`
+
+```
+func match(str1, str2) {
+  if (str1 == str2)
+    return true;
+
+  return false;
+}
+
+let status = match("hello", "hello");
+println(status);
+```
+
 # Built-in calls
 ## `print(...)`
 Print values to terminal  
