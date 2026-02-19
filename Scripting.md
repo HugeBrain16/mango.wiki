@@ -122,3 +122,31 @@ let asdf = "1.25";
 
 println(as_float(asdf));
 ```
+
+## `file_open(filename, mode)`
+opens a file with the specified mode
+
+```
+let file = file_open("readme.txt", "r");
+
+if (file)
+  println("File exist.");
+```
+
+## `file_read(file, length)`
+reads data from file by the specified length
+
+```
+let file = file_open("readme.txt", "r");
+
+let content = file_read(file, 32);
+println(content);
+```
+
+## `file_write(file, string)`
+writes string into the specified file
+
+```
+let file = file_open("readme.txt", "w");
+file_write(file, "This is the start of the readme");
+```
