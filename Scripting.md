@@ -150,3 +150,11 @@ writes string into the specified file
 let file = file_open("readme.txt", "w");
 file_write(file, "This is the start of the readme");
 ```
+
+## `input(prompt)`
+Takes user input from terminal
+
+```
+let msg = input("Type your message: ");
+println("Your message = ", msg);
+```
