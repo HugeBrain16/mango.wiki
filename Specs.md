@@ -1,5 +1,5 @@
 ## Kernel
-- Bootloader: multiboot2
+- Boot protocol: multiboot2
 
 ### Features
 - GDT
