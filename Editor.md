@@ -1,0 +1,1 @@
+The editor is launched from terminal command `edit <path to file>`
