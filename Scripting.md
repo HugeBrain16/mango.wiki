@@ -67,8 +67,8 @@ println(status);
 
 # Built-in calls
 ## `print(...)`
+
 Print values to terminal  
-can take unlimited arguments
 
 ```
 let msg = "Important message";
@@ -76,8 +76,8 @@ print(msg);
 ```
 
 ## `println(...)`
+
 Print values to terminal with newline  
-can take unlimited arguments
 
 ```
 let msg = "Critical message";
@@ -85,8 +85,8 @@ println(msg);
 ```
 
 ## `exec(command)`
+
 Execute commands  
-takes 1 argument
 
 ```
 println("Right now is...");
@@ -94,8 +94,9 @@ exec("time");
 exec("date");
 ```
 
-## `as_str()`
-takes 1 argument
+## `as_str(value)`
+
+Returns: `str`  
 
 ```
 let score = 1337;
@@ -103,8 +104,9 @@ let score = 1337;
 println("My score: " + as_str(score));
 ```
 
-## `as_int()`
-takes 1 argument
+## `as_int(value)`
+
+Returns: `int`  
 
 ```
 let score = 1337;
@@ -114,8 +116,9 @@ score = score + as_int(input_score);
 println(score);
 ```
 
-## `as_float()`
-takes 1 argument
+## `as_float(value)`
+
+Returns: `float`  
 
 ```
 let asdf = "1.25";
@@ -123,8 +126,10 @@ let asdf = "1.25";
 println(as_float(asdf));
 ```
 
-## `file_open(filename, mode)`
-opens a file with the specified mode
+## `file_open(path, mode)`
+
+Opens a file from path with the specified mode  
+Returns: `file`  
 
 ```
 let file = file_open("readme.txt", "r");
@@ -134,7 +139,9 @@ if (file)
 ```
 
 ## `file_read(file, length)`
-reads data from file by the specified length
+
+reads data from file by the specified length  
+Returns: `str`  
 
 ```
 let file = file_open("readme.txt", "r");
@@ -144,7 +151,8 @@ println(content);
 ```
 
 ## `file_write(file, string)`
-writes string into the specified file
+
+writes string into the specified file  
 
 ```
 let file = file_open("readme.txt", "w");
@@ -152,9 +160,21 @@ file_write(file, "This is the start of the readme");
 ```
 
 ## `input(prompt)`
-Takes user input from terminal
+
+Takes user input from terminal  
+Returns: `str`  
 
 ```
 let msg = input("Type your message: ");
 println("Your message = ", msg);
 ```
+
+## `config_has(path, name)`
+
+Checks if a key name exists  
+Returns: `bool`  
+
+## `config_get(path, name)`
+
+Retrieves key value from key name  
+Returns: `str`  
