@@ -65,6 +65,23 @@ let status = match("hello", "hello");
 println(status);
 ```
 
+## `while`
+
+```
+let i = 0;
+while (i < 5) {
+  println(i, "). Hello");
+}
+```
+
+## `for`
+
+```
+for (let i = 0; i < 5; i = i + 1) {
+  println(1, "). Hello");
+}
+```
+
 # Built-in calls
 ## `print(...)`
 
