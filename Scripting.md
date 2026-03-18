@@ -78,7 +78,7 @@ while (i < 5) {
 
 ```
 for (let i = 0; i < 5; i = i + 1) {
-  println(1, "). Hello");
+  println(i, "). Hello");
 }
 ```
 
