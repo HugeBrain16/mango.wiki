@@ -195,3 +195,34 @@ Returns: `bool`
 
 Retrieves key value from key name  
 Returns: `str`  
+
+## `list_init()`
+
+Initialize an empty list
+Returns: `list`
+
+## `list_push(list, value)`
+
+Pushes a value into an existing list
+value is **any** type
+
+## `list_get(list, index)`
+
+Gets value from a specific index of an existing list
+
+## `list_pop(list)`
+
+Pops value from the left of an existing list
+Returns: `any`
+
+## `list_remove(list, index)`
+
+Removes value from a specific index
+
+## `list_clear(list)`
+
+Clears every values in a list
+
+## `sleep(ms)`
+
+Sleeps in millisecond
