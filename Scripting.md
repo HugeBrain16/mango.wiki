@@ -226,3 +226,7 @@ Clears every values in a list
 ## `sleep(ms)`
 
 Sleeps in millisecond
+
+## `sys_ticks()`
+
+Gets current ticks.
