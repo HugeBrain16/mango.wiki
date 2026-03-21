@@ -208,12 +208,13 @@ value is **any** type
 
 ## `list_get(list, index)`
 
-Gets value from a specific index of an existing list
+Gets value from a specific index of an existing list  
+Returns: `any`  
 
 ## `list_pop(list)`
 
-Pops value from the left of an existing list
-Returns: `any`
+Pops value from the left of an existing list  
+Returns: `any`  
 
 ## `list_remove(list, index)`
 
