@@ -251,3 +251,13 @@ Returns: `int`
 
 Gets an argument from an index.  
 Returns: `str`
+
+## `rand()`
+
+Generates random numbers.  
+Returns: `int`
+
+## `randrange(min, max)`
+
+Generates random numbers within a range.  
+Returns: `int`
