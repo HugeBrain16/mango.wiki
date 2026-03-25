@@ -208,12 +208,12 @@ Returns: `str`
 
 ## `list_init()`
 
-Initialize an empty list
+Initialize an empty list  
 Returns: `list`
 
 ## `list_push(list, value)`
 
-Pushes a value into an existing list
+Pushes a value into an existing list  
 value is **any** type
 
 ## `list_get(list, index)`
