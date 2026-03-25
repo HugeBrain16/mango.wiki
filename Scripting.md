@@ -244,10 +244,10 @@ Gets current ticks.
 
 ## `argc()`
 
-Returns the count of arguments
+Returns the count of arguments.  
 Returns: `int`
 
 ## `argv(index)`
 
-Gets an argument from an index.
+Gets an argument from an index.  
 Returns: `str`
