@@ -176,6 +176,16 @@ let file = file_open("readme.txt", "w");
 file_write(file, "This is the start of the readme");
 ```
 
+## `file_isfile(path)`
+
+Checks if resolved path is a file  
+Returns: `bool`
+
+## `file_isfolder(path)`
+
+Checks if resolved path is a folder  
+Returns: `bool`
+
 ## `input(prompt)`
 
 Takes user input from terminal  
@@ -231,3 +241,13 @@ Sleeps in millisecond
 ## `sys_ticks()`
 
 Gets current ticks.
+
+## `argc()`
+
+Returns the count of arguments
+Returns: `int`
+
+## `argv(index)`
+
+Gets an argument from an index.
+Returns: `str`
