@@ -261,3 +261,13 @@ Returns: `int`
 
 Generates random numbers within a range.  
 Returns: `int`
+
+## `color_setfg(color)`
+
+Sets print foreground color  
+color names are in lowercase
+
+## `color_setbg(color)`
+
+Sets print background color  
+color names are in lowercase
