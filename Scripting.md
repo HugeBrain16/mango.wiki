@@ -271,3 +271,7 @@ color names are in lowercase
 
 Sets print background color  
 color names are in lowercase
+
+## `sys_log(msg)`
+
+Writes to serial com1 and the terminal
