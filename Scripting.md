@@ -275,3 +275,7 @@ color names are in lowercase
 ## `sys_log(msg)`
 
 Writes to serial com1 and the terminal
+
+## `exit(code)`
+
+Aborts the execution returning the specified exit code for the shell
