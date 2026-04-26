@@ -7,5 +7,5 @@ formatdisk
 setupsystem
 ```
 
-this will format the disk (old data will be lost) and creates a system folder for storing configs and scripts  
-this also creates init.sc file which is a script that gets executed after boot sequence finished
+this will format the disk (old data will be lost) and create a system folder for storing configs and scripts  
+this will also create a special file `init.sc` which is a script file that will get executed after boot sequence finished
