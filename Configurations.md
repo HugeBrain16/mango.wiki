@@ -35,6 +35,7 @@ Value: number value
 defaults to 0 if unset  
 
 ## `terminal.cfg`
+[valid colors](https://github.com/HugeBrain16/mango/blob/master/src/color.c)
 
 ### `color_fg`
 Value: color name
