@@ -8,6 +8,10 @@ some config requires only the key like `disable_welcome_message`
 Show path before the prompt symbol
 ### `prompt`
 Value: `arrow`, `tag`, `hashtag`, `dollar`
+### `max_history`
+Cap the terminal history by specified max amount
+
+Value: number value
 
 ## `system.cfg`
 
@@ -29,3 +33,11 @@ Value: number value
 `offset = -7` for -7  
   
 defaults to 0 if unset  
+
+## `terminal.cfg`
+
+### `color_fg`
+Value: color name
+
+### `color_bg`
+Value: color name
