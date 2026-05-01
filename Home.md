@@ -8,4 +8,4 @@ Resources:
 Libraries:
 - zlib v1.3.2
 - libspng v0.7.4
-- minimp3 `ca7c706`
+- minimp3 [`ca7c706`](https://github.com/lieff/minimp3/blob/ca7c706001331a5a8e3182ce3b3ce3b243589154/minimp3.h)
