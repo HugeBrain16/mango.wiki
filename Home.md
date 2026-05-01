@@ -8,3 +8,4 @@ Resources:
 Libraries:
 - zlib v1.3.2
 - libspng v0.7.4
+- minimp3 `ca7c706`
