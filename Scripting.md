@@ -279,3 +279,35 @@ Writes to serial com1 and the terminal
 ## `exit(code)`
 
 Aborts the execution returning the specified exit code for the shell
+
+## `ata_slot()`
+
+Get current active ata drive slot.
+
+## `ata_serial()`
+
+Get current drive serial number.
+
+## `ata_rev()`
+
+Get current drive firmware revision.
+
+## `ata_model()`
+
+Get current drive model number.
+
+## `cpu_name()`
+
+Get CPU name.
+
+## `cpu_vendor()`
+
+Get CPU vendor.
+
+## `cpu_family()`
+
+Get CPU family number.
+
+## `cpu_model()`
+
+Get CPU model number.
