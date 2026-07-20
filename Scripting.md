@@ -234,6 +234,10 @@ Removes value from a specific index
 
 Clears every values in a list
 
+## `list_str(list)`
+
+Returns a string representation of the list.
+
 ## `sleep(ms)`
 
 Sleeps in millisecond
