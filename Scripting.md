@@ -186,6 +186,11 @@ Returns: `bool`
 Checks if resolved path is a folder  
 Returns: `bool`
 
+## `file_list()`
+
+Lists item of current directory, or optionally from a specified path
+Returns: `list`, `null` if is not a folder or invalid path
+
 ## `input(prompt)`
 
 Takes user input from terminal  
@@ -237,6 +242,12 @@ Clears every values in a list
 ## `list_str(list)`
 
 Returns a string representation of the list.
+Returns: `str`
+
+## `list_has(list, value)`
+
+Checks if the list has `value`
+Returns: `bool`
 
 ## `sleep(ms)`
 
