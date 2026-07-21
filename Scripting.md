@@ -155,7 +155,9 @@ if (file)
   println("File exist.");
 ```
 
-## `file_read(file, length)`
+## `file_read(file)`
+
+*Optionally specify the length after* `file` *argument, otherwise read rest*
 
 reads data from file by the specified length  
 Returns: `str`  
@@ -164,6 +166,13 @@ Returns: `str`
 let file = file_open("readme.txt", "r");
 
 let content = file_read(file, 32);
+println(content);
+```
+  
+```
+let file = file_open("readme.txt", "r");
+
+let content = file_read(file);
 println(content);
 ```
 
@@ -188,7 +197,7 @@ Returns: `bool`
 
 ## `file_list()`
 
-Lists item of current directory, or optionally from a specified path
+Lists item of current directory, or optionally from a specified path  
 Returns: `list`, `null` if is not a folder or invalid path
 
 ## `input(prompt)`
@@ -241,12 +250,12 @@ Clears every values in a list
 
 ## `list_str(list)`
 
-Returns a string representation of the list.
+Returns a string representation of the list.  
 Returns: `str`
 
 ## `list_has(list, value)`
 
-Checks if the list has `value`
+Checks if the list has `value`  
 Returns: `bool`
 
 ## `sleep(ms)`
