@@ -15,8 +15,6 @@ Value: number value
 
 ## `system.cfg`
 
-### `disable_welcome_message`
-Disables the "Welcome to Mango!" message
 ### `disable_user_scripts`
 Disables executing any scripts in `/system/scripts/` if shell tries to fall back to it.
 
@@ -42,3 +40,15 @@ Value: color name
 
 ### `color_bg`
 Value: color name
+
+## `desktop.cfg`
+
+### `wallpaper`
+Value: path  
+
+custom wallpaper path. **png** only
+
+### `cursor`
+Value: path  
+
+custom 16x16 cursor png
