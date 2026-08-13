@@ -13,14 +13,13 @@ programs coded within the kernel mostly
 - `date [utc_offset]`
 - `datetime [utc_offset]`
 - `reloadconfig`
-- `setupsystem`
 - `list [path]`
 - `goto <path>`
 - `goup`
 - `whereami`
 - `newfile <path>`
 - `delfile <path>`
-- `edit <path>`
+- `edit [path]`
 - `printfile <path>`
 - `copyfile <source> <destination>`
 - `movefile <source> <destination>`
@@ -35,8 +34,15 @@ programs coded within the kernel mostly
 - `viewimage <path>`
 - `playaudio <path>`
 - `listpci [nobus] [nodevice] [norev] [class] [subclass]`
+- `meminfo`
+- `desktop`
 
 ## Editor
 
-![with scale 2](https://i.imgur.com/NSIVnbU.png)
-The editor is launched from terminal command `edit <path to file>`
+![with scale 2](https://i.imgur.com/NSIVnbU.png)  
+The editor is launched from terminal command `edit [path to file]`
+
+## Desktop
+
+![wallpaper by batlord](https://i.imgur.com/eLmifyj.png)  
+Desktop is launched from terminal command `desktop`
