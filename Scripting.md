@@ -286,6 +286,16 @@ Returns: `int`
 Generates random numbers within a range.  
 Returns: `int`
 
+## `color(name)`
+
+Gets color by name, -1 if invalid
+Returns: `int`
+
+## `color_rgb(r, g, b)`
+
+Gets RGB value
+Returns: `int`
+
 ## `color_setfg(color)`
 
 Sets print foreground color  
@@ -335,3 +345,35 @@ Get CPU family number.
 ## `cpu_model()`
 
 Get CPU model number.
+
+## `screen_width()`
+
+Get screen width
+Returns: `int`
+
+## `screen_height()`
+
+Get screen height
+Returns: `int`
+
+## `screen_pitch()`
+
+Get screen pitch
+Returns: `int`
+
+## `screen_scale()`
+
+Get screen scale
+Returns: `float`
+
+## `screen_clear(color)`
+
+Clears buffer with specified color
+
+## `screen_draw(x, y, color)`
+
+Draws pixel to buffer
+
+## `screen_flush()`
+
+Flushes backbuffer
