@@ -346,6 +346,10 @@ Get CPU family number.
 
 Get CPU model number.
 
+## `screen_init()`
+
+Initializes script screen buffer.
+
 ## `screen_width()`
 
 Get screen width
