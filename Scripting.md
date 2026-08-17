@@ -82,6 +82,17 @@ for (let i = 0; i < 5; i = i + 1) {
 }
 ```
 
+## `include`
+
+includes other script files
+```
+include "test_module.sc";
+include "/system/modules/vector.sc";
+
+# call vector_2d defined in vector.sc
+let vec = vector_2d(1.0, 1.0);
+```
+
 # Built-in calls
 ## `print(...)`
 
