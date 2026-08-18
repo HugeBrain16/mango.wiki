@@ -93,6 +93,24 @@ include "/system/modules/vector.sc";
 let vec = vector_2d(1.0, 1.0);
 ```
 
+## `delete`
+
+deletes definitions. e.g., variables & functions
+```
+let name = "Sudo";
+
+func greet(name) {
+  println("Hi, ", name, "!");
+}
+
+greet(name);
+
+delete greet;
+delete name;
+
+greet(name);
+```
+
 # Built-in calls
 ## `print(...)`
 
