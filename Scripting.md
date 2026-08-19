@@ -38,13 +38,19 @@ println(str);
 
 ## `null`
 
-null
+null. falsy.
 
 ```
 let x = 10;
 println(x);
 x = null;
 println(x);
+
+let save = load_save(1);
+if (save)
+  println("Save loaded!");
+else
+  println("Failed to load save.");
 ```
 
 ## `true` & `false`
@@ -71,6 +77,7 @@ println(status);
 let i = 0;
 while (i < 5) {
   println(i, "). Hello");
+  i = i + 1;
 }
 ```
 
@@ -95,7 +102,8 @@ let vec = vector_2d(1.0, 1.0);
 
 ## `delete`
 
-deletes definitions. e.g., variables & functions
+Deletes definitions (e.g., variables & functions) from unscoped environment.
+Meaning, previous reachable definitions can be deleted.
 ```
 let name = "Sudo";
 
@@ -109,6 +117,37 @@ delete greet;
 delete name;
 
 greet(name);
+```
+
+# Comments
+
+## Single line
+
+starts with `#` and terminated by newline (`\n`)
+
+```
+print("Hello");
+# print(" world");
+println("!");
+```
+
+## multi-line
+
+starts with `#-` ends by `-#`
+
+```
+#- module.sc
+Description of module.
+Example:
+
+module_init();
+-#
+
+func add(x, y) {
+  #- adds 2 numbers and returns the result -#
+
+  return x + y;
+}
 ```
 
 # Built-in calls
