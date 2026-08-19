@@ -133,7 +133,7 @@ println("!");
 
 ## multi-line
 
-starts with `#-` ends by `-#`
+starts with `#-` and terminated by `-#`
 
 ```
 #- module.sc
