@@ -471,7 +471,7 @@ Sets print state. If **false**, disable print output (affetcs **print()**, and *
 ## `internal_getvars(type)`
 type: `str` or `null`  
 
-Gets defined variables as far as this one gets called.  
+Gets defined variables up to where this function called.  
 Returns: `varlist`  
 
 ```
