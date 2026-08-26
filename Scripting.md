@@ -356,12 +356,12 @@ Returns: `int`
 
 ## `color(name)`
 
-Gets color by name, -1 if invalid
+Gets color by name, -1 if invalid  
 Returns: `int`
 
 ## `color_rgb(r, g, b)`
 
-Gets RGB value
+Gets RGB value  
 Returns: `int`
 
 ## `color_setfg(color)`
@@ -420,22 +420,22 @@ Initializes script screen buffer.
 
 ## `screen_width()`
 
-Get screen width
+Get screen width  
 Returns: `int`
 
 ## `screen_height()`
 
-Get screen height
+Get screen height  
 Returns: `int`
 
 ## `screen_pitch()`
 
-Get screen pitch
+Get screen pitch  
 Returns: `int`
 
 ## `screen_scale()`
 
-Get screen scale
+Get screen scale  
 Returns: `float`
 
 ## `screen_clear(color)`
@@ -449,3 +449,64 @@ Draws pixel to buffer
 ## `screen_flush()`
 
 Flushes backbuffer
+
+## `printcap_init()`
+
+Initialize print buffer. This buffer is used within the script runtime environment to capture print messages.  
+
+## `printcap_get()`
+
+Returns print buffer.  
+Returns: `str`
+
+## `printcap_close()`
+
+Reset print buffer.
+
+## `printcap_print(state)`
+state: `bool`  
+
+Sets print state. If **false**, disable print output (affetcs **print()**, and **println()**)
+
+## `internal_getvars(type)`
+type: `str` or `null`  
+
+Gets defined variables as far as this one gets called.  
+Returns: `varlist`  
+
+```
+func cmd_hello() {
+  println("Hello!");
+}
+
+# get only function type
+# passing null will not account variable's value type, as in get all defined variables so far
+let vars = internal_getvars("function");
+
+for (let i = 0; i < sizeof(vars); i += 1) {
+  let name = internal_getname(vars[i]);
+
+  if (string_startswith(name, "cmd_")) {
+    let fn = internal_getvalue(vars[i]);
+
+    fn();
+  }
+}
+
+#- Outputs:
+Hello!
+
+-#
+```
+
+## `internal_getname(var)`
+var: `var`
+
+Gets the name of a variable.  
+Returns: `str`
+
+## `internal_getvalue(var)`
+var: `var`
+
+Gets the value of a variable.  
+Returns: any
