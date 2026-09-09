@@ -36,6 +36,7 @@ programs coded within the kernel mostly
 - `listpci [nobus] [nodevice] [norev] [class] [subclass]`
 - `meminfo`
 - `desktop`
+- `netinfo`
 
 ## Editor
 
