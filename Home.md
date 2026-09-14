@@ -4,7 +4,7 @@ Resources:
 - https://osdev.org/wiki/Expanded_Main_Page
 - https://osdev.wiki
 - https://www.gnu.org/software/grub/manual/multiboot/multiboot.html
-- https://github.com/lordmilko/i686-elf-tools/releases/tag/7.1.0 (toolchain used)
+- https://github.com/lordmilko/i686-elf-tools/releases/tag/15.2.0 (toolchain used)
 - https://www.rfc-editor.org/info/rfc791 (ipv4 protocol)
 - https://www.rfc-editor.org/info/rfc792 (icmp protocol)
 - https://www.rfc-editor.org/info/rfc768 (udp protocol)
