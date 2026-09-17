@@ -9,7 +9,7 @@
 - Heap allocator
 - Dynamic list
 - Serial IO
-- Exceptions
+- Exceptions (on panic)
 
 ## Video
 - Width: 1024
