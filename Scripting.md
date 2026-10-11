@@ -20,7 +20,7 @@ func say(msg) {
   println(msg);
 }
 
-say("Great things are happening...");
+say("Hello mango");
 ```
 
 ## `return`
