@@ -12,8 +12,8 @@
 - Exceptions (on panic)
 
 ## Video
-- Width: 1024
-- Height: 768
+- Width: 640
+- Height: 480
 - Bit depth: 32
 
 ## File System
