@@ -7,7 +7,7 @@
 - PIT
 - IRQ handler
 - Heap allocator
-- Serial IO
+- Serial output
 - Exceptions (on panic)
 
 ## Video
