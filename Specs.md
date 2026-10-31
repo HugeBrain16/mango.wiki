@@ -7,7 +7,6 @@
 - PIT
 - IRQ handler
 - Heap allocator
-- Dynamic list
 - Serial IO
 - Exceptions (on panic)
 
